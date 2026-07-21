@@ -29,14 +29,14 @@ The assessment addresses three interlocking dimensions:
 
 | Technology | Representative system |
 |---|---|
-| Compressed hydrogen | Type IV composite tank, 700 bar |
+| Compressed hydrogen | Type IV composite tank at 700 bar |
 | Liquid hydrogen | Cryogenic tank at 20 K with vacuum-insulated walls |
 | Metal hydride | TiFe (low-temperature) and MgH₂ (high-capacity) systems |
 
 ## Applications considered
 
 - **Fuel-cell passenger car** - ~5 kg H₂, 500 km range, ≤5 min refuel, tight mass/volume envelope
-- **Heavy-goods truck** — 40–80 kg H₂, longer refuel windows acceptable, cost-sensitive
+- **Heavy-goods truck** - 40-80 kg H₂, longer refuel windows acceptable, cost-sensitive
 
 ## Methodology
 
@@ -77,8 +77,6 @@ cd hydrogen-storage-transport-comparison
 pip install -r requirements.txt
 jupyter notebook
 ```
-
-Run the notebooks in numerical order.
 
 ## Progress
 
